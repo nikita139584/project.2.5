@@ -10,7 +10,7 @@ import Store from "/src/components/Store";
 import StoreMac from "/src/Store/StoreMac.jsx";
 import IPad from "/src/Store/StoreIpad.jsx";
 import Case from "/src/Store/StoreCase.jsx";
-import IPhone from "/src/Store/StoreIPhone.jsx";
+import IPhone from "/src/Store/StoreIphone.jsx";
 import Support from "/src/components/Support.jsx";
 import Watch from "/src/Store/StoreWatch.jsx";
 import AirPods from "/src/Store/StoreAirPods.jsx";
